@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HTML Tutorial - Part 2: Elements, Attributes & Semantic HTML</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+  }
+  h1, h2, h3 {
+    color: #2c3e50;
+  }
+  pre {
+    background: #2d2d2d;
+    color: #000000;
+    padding: 1rem;
+    overflow-x: auto;
+    border-radius: 5px;
+    font-family: Consolas, Monaco, monospace;
+  }
+  code {
+    background: #eee;
+    padding: 2px 4px;
+    border-radius: 3px;
+  }
+  ul {
+    margin-bottom: 1rem;
+  }
+  a {
+    color: #3498db;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  blockquote {
+    border-left: 4px solid #3498db;
+    padding-left: 1rem;
+    color: #555;
+    font-style: italic;
+    margin: 1rem 0;
+    background: #e8f0fe;
+  }
+</style>
+</head>
+<body>
+
+<h1>HTML Tutorial - Part 2: Elements, Attributes & Semantic HTML</h1>
+
+<p>Welcome back! In this part, we will explore HTML elements in depth, learn how to use attributes effectively, and understand semantic HTML — which improves accessibility and SEO.</p>
+
+<h2>HTML Elements and Tags</h2>
+<p>An HTML element consists of a start tag, content, and an end tag:</p>
+<pre><code>&lt;tagname attribute="value"&gt;Content&lt;/tagname&gt;</code></pre>
+<p>Some elements can be self-closing (void elements) like <code>&lt;img&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;input&gt;</code>, which do not have a closing tag.</p>
+
+<h3>Attributes</h3>
+<p>Attributes provide additional information about elements and come in key-value pairs inside the opening tag:</p>
+<ul>
+  <li><code>href</code> for links</li>
+  <li><code>src</code> for images and media</li>
+  <li><code>alt</code> for alternative text</li>
+  <li><code>id</code> and <code>class</code> for styling and scripting</li>
+  <li><code>title</code> to add tooltip text</li>
+  <li>Boolean attributes like <code>disabled</code>, <code>checked</code>, and <code>readonly</code></li>
+</ul>
+
+<h2>Common Attributes Examples</h2>
+<pre><code>&lt;a href="https://www.example.com" target="_blank" title="Go to example.com"&gt;Example&lt;/a&gt;
+&lt;img src="photo.jpg" alt="A beautiful scenery" width="600"&gt;
+&lt;input type="checkbox" checked&gt;
+</code></pre>
+
+<h2>Semantic HTML</h2>
+<p>Semantic HTML uses meaningful tags that describe the content’s purpose, making your markup clearer and more accessible.</p>
+
+<h3>Examples of Semantic Elements</h3>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+<thead style="background-color: #2c3e50; color: white;">
+  <tr><th>Element</th><th>Description</th></tr>
+</thead>
+<tbody>
+  <tr><td><code>&lt;header&gt;</code></td><td>Defines introductory content or navigation links</td></tr>
+  <tr><td><code>&lt;nav&gt;</code></td><td>Defines a set of navigation links</td></tr>
+  <tr><td><code>&lt;main&gt;</code></td><td>Main content of the document</td></tr>
+  <tr><td><code>&lt;article&gt;</code></td><td>Independent, self-contained content</td></tr>
+  <tr><td><code>&lt;section&gt;</code></td><td>Thematic grouping of content</td></tr>
+  <tr><td><code>&lt;aside&gt;</code></td><td>Content aside from the main content (sidebar)</td></tr>
+  <tr><td><code>&lt;footer&gt;</code></td><td>Footer for a section or page</td></tr>
+</tbody>
+</table>
+
+<h2>Why Use Semantic HTML?</h2>
+<ul>
+  <li>Improves accessibility for screen readers and assistive tech</li>
+  <li>Enhances SEO by helping search engines understand content</li>
+  <li>Makes code easier to read and maintain</li>
+</ul>
+
+<h2>Example: Semantic HTML Page Structure</h2>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Semantic HTML Example&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+      &lt;h1&gt;Site Title&lt;/h1&gt;
+      &lt;nav&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+      &lt;article&gt;
+        &lt;h2&gt;Article Title&lt;/h2&gt;
+        &lt;p&gt;Content goes here.&lt;/p&gt;
+      &lt;/article&gt;
+      &lt;aside&gt;
+        &lt;h3&gt;Related Links&lt;/h3&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="#"&gt;Link 1&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/aside&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;
+      &lt;p&gt;Copyright 2025&lt;/p&gt;
+    &lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+<h2>More on HTML Elements</h2>
+<p>We’ll explore tables, forms, multimedia, and advanced HTML in Part 3.</p>
+
+<hr />
+<p style="text-align: center; font-style: italic;">End of Part 2</p>
+
+</body>
+</html>
